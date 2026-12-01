@@ -1,5 +1,6 @@
-tables:
-  - name: "GBAPERSOONTAB"
+datasets:
+  "GBAPERSOONTAB":
+    description: "Personal data"
     path_sav:
       2022: "GBAPERSOONTABV1.sav"
     cols:
@@ -11,7 +12,8 @@ tables:
       - GBAGEBOORTELANDMOEDER
       - GBAGEBOORTELANDVADER
 
-  - name: "HOOGSTEOPLJJJJTABVV"
+  "HOOGSTEOPLJJJJTABVV":
+    description: "Personal education data"
     path_sav:
       2022: "HOOGSTEOPLJJJJTABVV2.sav"
     cols:
@@ -19,7 +21,8 @@ tables:
       - RINPERSOONS
       - OPLNIVSOI2016AGG4HBMETNIRWO
 
-  - name: "GBAHUISHOUDENSBUS"
+  "GBAHUISHOUDENSBUS":
+    description: "Personal household data"
     startKey: "DATUMAANVANGHH"
     endKey: "DATUMEINDEHH"
     path_sav:
@@ -32,7 +35,8 @@ tables:
       - DATUMAANVANGHH
       - DATUMEINDEHH
 
-  - name: "BAANKENMERKENBUS"
+  "BAANKENMERKENBUS":
+    description: "Personal job data"
     startKey: "DATUMAANVANGBAANID"
     endKey: "EINDEBAANID"
     path_sav:
