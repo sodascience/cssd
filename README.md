@@ -27,9 +27,9 @@ You may encounter the following dependencies in which case please install these 
 ## Configuration
 For this it is important to understand how the files are strucutred starting with tablesconfig.yaml: 
 
- 
-
 This yaml contains a list of all tables you want as part of your dataset. An entry looks as follows:
+
+![tabtables](img/tabshot.png)
 
 `name` does not need to match CBS names exactly but needs to be recognizable to you and must be aligned with the other config (more on that later).  
 
@@ -39,16 +39,23 @@ This yaml contains a list of all tables you want as part of your dataset. An ent
 
 This is how it works for TAB files where the data is yearly by default, BUS tables have an additional feature. 
 
+![bustables](img/busshot.png)
 
 `startKey` and `endKey` should match the names of the columns containing the event start and enddate. This eventdata is converted to yearly data. 
 
 `path_sav` still contains years but these are not taken into account. Put any year and then the correct path to the BUS file. 
 
  
+Note: You may add any table to this file or delete any table as long as it follows conventions it will work. The same goes for certain years or columns. Order matters as you cannot join on a non-existent column.
 
-Note: You may add any table to this file or delete any table as long as it follows conventions it will work. The same goes for certain years or columns. 
+Now as for joinsconfig.yaml:
 
- 
+This contains the columns on which to join new tables to the the dataset.
+
+![joinsconfig](img/joinsshot.png)
+
+Note: By default all columns are joined on year as well.
+
 
 
 ## Contact
