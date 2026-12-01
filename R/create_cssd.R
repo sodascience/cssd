@@ -25,8 +25,8 @@ create_cssd <- function(){
 
   data <- NULL
   firstRun <- TRUE
-  for(table in tables$tables) {
-    tableName <- table$name
+  for(tableName in names(tables$datasets)) {
+    table <- tables$datasets[[tableName]]
     tablePaths <- table$path_sav
 
     startKey <- table$startKey
